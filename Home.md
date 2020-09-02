@@ -15,10 +15,16 @@ Welcome to the stockViewer wiki!
 ![](photos/stockChartv1.PNG)
 ### Main Portfolio view
 ![](photos/portfolio.png)
+### Adding a position 
+![](photos/addpositionPlus.PNG)
+### Converting Portfolio Currency
+![](photos/currencyConversion.PNG)
 ### Stock Data Popup Owned 
 ![](photos/stockchartowned.PNG)
 ![](photos/stockOwnedPurchaseRange.PNG)
 ![](photos/showPositionpopup.PNG)
+### Add to position from popup 
+![](photos/addPosition.PNG)
 ### Market sector chart
 ![](photos/marketsector.PNG)
 ![](photos/marketsectorcurrent.PNG)

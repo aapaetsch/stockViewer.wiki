@@ -1,2 +1,2 @@
 Welcome to the stockViewer wiki!
-![](images/world.png)
+[[images/world.png]]

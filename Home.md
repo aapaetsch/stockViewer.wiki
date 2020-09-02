@@ -5,11 +5,21 @@ Welcome to the stockViewer wiki!
 ### Main Page
 ![](photos/world.png)
 ### Sign up 
-![](photos/signinscreen.png)
-![](photos/signup.png)
+![](photos/signinscreen.PNG)
+![](photos/signup.PNG)
 ### Login 
-![](photos/login.png)
-![](photos/loginscreen.png)
-![](photos/signinGoogle.png)
+![](photos/login.PNG)
+![](photos/loginscreen.PNG)
+![](photos/signinGoogle.PNG)
 ### Unowned search result 
-![](photos/stockChart v1.png)
+![](photos/'stockChart v1.PNG')
+### Main Portfolio view
+![](photos/portfolio.png)
+![](photos/bottomPortfolio.PNG)
+### Stock Data Popup Owned 
+![](photos/stockchartowned.PNG)
+![](photos/stockOwnedPurchaseRange.PNG)
+![](photos/showPositionpopup.PNG)
+### Market sector chart
+![](photos/marketsector.PNG)
+![](photos/marketsectorcurrent.PNG)

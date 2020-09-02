@@ -12,10 +12,9 @@ Welcome to the stockViewer wiki!
 ![](photos/loginscreen.PNG)
 ![](photos/signinGoogle.PNG)
 ### Unowned search result 
-![](photos/'stockChart v1.PNG')
+![](photos/stockChartv1.PNG)
 ### Main Portfolio view
 ![](photos/portfolio.png)
-![](photos/bottomPortfolio.PNG)
 ### Stock Data Popup Owned 
 ![](photos/stockchartowned.PNG)
 ![](photos/stockOwnedPurchaseRange.PNG)
